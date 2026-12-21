@@ -41,7 +41,12 @@
   background: #fff;
 }
 
-.right-pane {
+section.right-pane {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
   background: var(--brand-blue);
   display: flex;
   flex-direction: column;
@@ -49,33 +54,44 @@
   align-items: center;
 }
 
-header {
+/* section.right-pane svg {
+  position: sticky;
+}
+ */
+form#cadastroForm {
+  margin-top: 64px;
+}
+
+header#cabecalho {
   margin-bottom: 24px;
-  text-align: center;
+  text-align: left;
 }
 
-h1 {
+header#cabecalho h1 {
   margin: 0 0 8px;
-  font-size: 26px;
 }
 
-header p {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.5;
+h1#titulo {
+/*   margin: 0 0 8px;
+  font-size: 26px; */
+
+  font: var(--heading2);
+}
+
+p#info {
+  margin-bottom: 24px;
 }
 
 .field {
   margin-bottom: 17px;
 }
 
-label {
+form label {
   display: block;
-  margin-bottom: 7px;
-  font-weight: 600;
+  margin-bottom: 4px;
 }
 
-input:not([type="checkbox"]) {
+input:not([type="checkbox"]), select {
   width: 100%;
   min-height: 45px;
   padding: 10px 12px;
@@ -133,6 +149,11 @@ button:hover {
   background: var(--primary-dark);
 }
 
+#buttons {
+  display: flex;
+  gap: 16px;
+}
+
 .success {
   margin: 14px 0 0;
   color: #166534;
@@ -140,7 +161,8 @@ button:hover {
   font-weight: 600;
 }
 
-@media (max-width: 480px) {
+
+/* @media (max-width: 480px) {
   form {
     padding: 24px 19px;
   }
@@ -149,3 +171,4 @@ button:hover {
     font-size: 23px;
   }
 }
+ */

@@ -12,14 +12,15 @@
     <div class="split-container">
       <section class="pane left-pane">
         <form id="cadastroForm" novalidate>
-          <header>
-            <h1>Formulário de inscrição</h1>
+          <header id="cabecalho">
+            <h1 id="titulo">Formulário de inscrição</h1>
             <p>
               Preencha os dados abaixo para fazer sua inscrição no Programa
               Trilhas.
             </p>
           </header>
-          <p>Informações do participante</p>
+
+          <p id="info">Informações do participante</p>
           <div class="field">
             <label for="nome">Nome completo</label>
             <input
@@ -83,16 +84,20 @@
             />
             <small class="error" id="telefoneError"></small>
           </div>
+
           <label class="terms">
             <input type="checkbox" id="termos" name="termos" />
             <span
               >Declaro que li e concordo com os Termos e Condições e com a
-              Política de Privacidade.</span
-            >
+              Política de Privacidade.</span>
           </label>
           <small class="error" id="termosError"></small>
-          <button type="submit">Fazer inscrição</button>
-          <button type="submit">Cancelar</button>
+
+          <div id="buttons">
+            <button type="submit">Cancelar</button>
+            <button type="submit">Fazer inscrição</button>
+          </div>
+
           <p
             id="successMessage"
             class="success"
