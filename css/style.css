@@ -9,7 +9,13 @@
   --heading1: 500 32px/120% 'Poppins', sans-serif;
   --heading2: 500 24px/120% 'Poppins', sans-serif;
   --heading3: 500 20px/120% 'Poppins', sans-serif;
-  --heading4: 500 16px/120% 'Poppins', sans-serif;
+  --heading4: 16px/120% 'Poppins', sans-serif;
+
+  /* Cores */
+  --text-secondary: #57534E;
+  --text-highlight: #E43A12;
+  --semantic-error: #DC2626;
+
 
 
   --primary: #4f46e5;
@@ -78,7 +84,14 @@ h1#titulo {
   font: var(--heading2);
 }
 
+header p {
+  font: var(--heading4);
+  color: var(--text-secondary);
+}
+
 p#info {
+  font: var(--heading4);
+  font-weight: 500;
   margin-bottom: 24px;
 }
 
@@ -87,6 +100,9 @@ p#info {
 }
 
 form label {
+  font: var(--heading4);
+  font-size: 14px;
+  color: var(--text-secondary);
   display: block;
   margin-bottom: 4px;
 }
@@ -126,23 +142,33 @@ input.invalid {
   font-weight: 400;
 }
 
+span.highlight {
+  color: var(--text-highlight);
+}
+
 .terms input {
   width: 17px;
   height: 17px;
   accent-color: var(--primary);
 }
 
-button {
+#buttons button {
   width: 100%;
   min-height: 48px;
   margin-top: 12px;
   border: 0;
   border-radius: 8px;
-  background: var(--primary);
+  font: var(--heading4);
+  background: var(--semantic-error);
   color: #fff;
-  font: inherit;
-  font-weight: 700;
+  font-weight: 500;
   cursor: pointer;
+}
+
+button#cancelar {
+  background: white;
+  color: var(--semantic-error);
+  border: 1px solid var(--semantic-error);
 }
 
 button:hover {
